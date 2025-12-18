@@ -108,7 +108,7 @@ export const HomePage: React.FC<HomePageProps> = ({
       </section>
 
       {/* Flash Deals */}
-      <section className="py-8 bg-gradient-to-r from-orange-500 to-red-500">
+      <section className="py-8 bg-gradient-to-r from-green-500 to-blue-500">
         <div className="max-w-7xl mx-auto px-4">
           <div className="flex items-center justify-between mb-6">
             <div className="flex items-center gap-3">
@@ -286,10 +286,10 @@ export const HomePage: React.FC<HomePageProps> = ({
       {/* CTA Banner */}
       <section className="py-8">
         <div className="max-w-7xl mx-auto px-4">
-          <div className="bg-gradient-to-r from-blue-600 to-purple-600 rounded-2xl p-8 md:p-12 text-white text-center">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">Start Selling on TindaPH</h2>
+          <div className="bg-gradient-to-r from-green-600 to-purple-600 rounded-2xl p-8 md:p-12 text-white text-center">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">Start Selling on TindahanSaBantayanon</h2>
             <p className="text-blue-100 mb-6 max-w-2xl mx-auto">
-              Join thousands of successful vendors and reach millions of customers across the Philippines.
+              Join hundreds of successful vendors and reach millions of customers across the Philippines.
               Low commission rates and dedicated seller support.
             </p>
             <button className="px-8 py-3 bg-white text-blue-600 font-bold rounded-xl hover:bg-blue-50 transition-colors">

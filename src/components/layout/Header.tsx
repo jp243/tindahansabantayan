@@ -96,15 +96,15 @@ export const Header: React.FC<HeaderProps> = ({
     <>
       <header className="sticky top-0 z-30 bg-white shadow-sm">
         {/* Top Bar */}
-        <div className="bg-orange-500 text-white text-xs py-1.5">
+        <div className="bg-green-500 text-white text-xs py-1.5">
           <div className="max-w-7xl mx-auto px-4 flex items-center justify-between">
-            <p>Free shipping on orders over ₱999!</p>
+            <p>Free shipping on orders over ₱100!</p>
             <div className="hidden sm:flex items-center gap-4">
               <button
                 onClick={() => onViewChange?.('vendor-register')}
                 className="hover:underline"
               >
-                Sell on TindaPH
+                Sell on TindahanSaBantayanon
               </button>
               <span>|</span>
               <span>Help Center</span>
@@ -132,7 +132,7 @@ export const Header: React.FC<HeaderProps> = ({
                 <Store className="w-6 h-6 text-white" />
               </div>
               <span className="text-2xl font-bold text-gray-800 hidden sm:block">
-                Tinda<span className="text-orange-500">PH</span>
+                TindahanSa<span className="text-green-500">Bantayanon</span>
               </span>
             </button>
 

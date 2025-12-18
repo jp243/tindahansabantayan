@@ -71,11 +71,11 @@ export const Footer: React.FC = () => {
                 <Store className="w-6 h-6 text-white" />
               </div>
               <span className="text-2xl font-bold text-white">
-                Tinda<span className="text-orange-500">PH</span>
+                TindahanSa<span className="text-green-500">Bantayanon</span>
               </span>
             </div>
             <p className="text-gray-400 mb-4 max-w-sm">
-              The Philippines' leading multi-vendor marketplace. Shop from thousands of local sellers and discover amazing deals every day.
+              The Bantayanon's leading multi-vendor marketplace. Shop from our local sellers and discover amazing deals every day.
             </p>
             <div className="flex items-center gap-3">
               <a href="#" className="w-10 h-10 bg-gray-800 hover:bg-orange-500 rounded-lg flex items-center justify-center transition-colors">
@@ -125,15 +125,15 @@ export const Footer: React.FC = () => {
             <ul className="space-y-3">
               <li className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-orange-500 flex-shrink-0 mt-0.5" />
-                <span>123 Ayala Avenue, Makati City, Metro Manila, Philippines</span>
+                <span>Bantigue, Bantayan, Cebu, Philippines</span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="w-5 h-5 text-orange-500 flex-shrink-0" />
-                <span>+63 2 8123 4567</span>
+                <span>+63 9641387115</span>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="w-5 h-5 text-orange-500 flex-shrink-0" />
-                <span>support@tindaph.com</span>
+                <span>jaypebayonon@gmail.com</span>
               </li>
             </ul>
           </div>
@@ -166,7 +166,7 @@ export const Footer: React.FC = () => {
       <div className="border-t border-gray-800">
         <div className="max-w-7xl mx-auto px-4 py-4">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-gray-400">
-            <p>© 2024 TindaPH. All rights reserved.</p>
+            <p>© 2025 TindahanSaBantayanon. All rights reserved.</p>
             <div className="flex items-center gap-4">
               <span>Payment Methods:</span>
               <div className="flex items-center gap-2">

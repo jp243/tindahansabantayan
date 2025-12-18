@@ -76,7 +76,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose, initialMo
           onClick={(e) => e.stopPropagation()}
         >
           {/* Header */}
-          <div className="relative bg-gradient-to-r from-orange-500 to-orange-600 p-6 text-white">
+          <div className="relative bg-gradient-to-r from-green-500 to-blue-600 p-6 text-white">
             <button
               onClick={onClose}
               className="absolute top-4 right-4 p-1 hover:bg-white/20 rounded-full transition-colors"
@@ -86,10 +86,10 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose, initialMo
             <h2 className="text-2xl font-bold">
               {mode === 'login' ? 'Welcome Back!' : 'Create Account'}
             </h2>
-            <p className="text-orange-100 mt-1">
+            <p className="text-green-100 mt-1">
               {mode === 'login'
                 ? 'Sign in to continue shopping'
-                : 'Join TindaPH marketplace'}
+                : 'Join TindahanSaBantayanon marketplace'}
             </p>
           </div>
 
@@ -248,7 +248,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose, initialMo
             <button
               type="submit"
               disabled={isLoading}
-              className="w-full py-3 bg-orange-500 hover:bg-orange-600 text-white font-bold rounded-xl flex items-center justify-center gap-2 transition-colors disabled:opacity-70"
+              className="w-full py-3 bg-orange-500 hover:bg-green-600 text-white font-bold rounded-xl flex items-center justify-center gap-2 transition-colors disabled:opacity-70"
             >
               {isLoading ? (
                 <>
@@ -268,7 +268,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose, initialMo
                 <p className="font-semibold mb-1">Demo Accounts:</p>
                 <p>Customer: customer@email.com / customer123</p>
                 <p>Vendor: vendor@islandgoods.ph / vendor123</p>
-                <p>Admin: admin@tindaph.com / admin123</p>
+                {/* <p>Admin: admin@tindaph.com / admin123</p> */}
               </div>
             )}
 
